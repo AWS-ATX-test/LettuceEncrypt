@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<coverage line-rate="1" branch-rate="1" version="1.9" timestamp="1786662059" lines-covered="10" lines-valid="10" branches-covered="4" branches-valid="4">
+  <sources>
+    <source>/</source>
+  </sources>
+  <packages>
+    <package name="McMaster.AspNetCore.Kestrel.Certificates" line-rate="1" branch-rate="1" complexity="4">
+      <classes>
+        <class name="Microsoft.AspNetCore.Hosting.KestrelHttpsOptionsExtensions" filename="tmp/build_20_z88wt/source/src/Kestrel.Certificates/KestrelHttpsOptionsExtensions.cs" line-rate="1" branch-rate="1" complexity="4">
+          <methods>
+            <method name="UseServerCertificateSelector" signature="(Microsoft.AspNetCore.Server.Kestrel.Https.HttpsConnectionAdapterOptions,McMaster.AspNetCore.Kestrel.Certificates.IServerCertificateSelector)" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="24" hits="6" branch="False" />
+                <line number="25" hits="6" branch="False" />
+                <line number="26" hits="6" branch="False" />
+                <line number="27" hits="5" branch="False" />
+                <line number="28" hits="5" branch="False" />
+                <line number="29" hits="6" branch="False" />
+                <line number="30" hits="5" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="17" type="jump" coverage="100%" />
+                    <condition number="27" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="31" hits="11" branch="False" />
+                <line number="33" hits="6" branch="False" />
+                <line number="34" hits="6" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="24" hits="6" branch="False" />
+            <line number="25" hits="6" branch="False" />
+            <line number="26" hits="6" branch="False" />
+            <line number="27" hits="5" branch="False" />
+            <line number="28" hits="5" branch="False" />
+            <line number="29" hits="6" branch="False" />
+            <line number="30" hits="5" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="17" type="jump" coverage="100%" />
+                <condition number="27" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="31" hits="11" branch="False" />
+            <line number="33" hits="6" branch="False" />
+            <line number="34" hits="6" branch="False" />
+          </lines>
+        </class>
+      </classes>
+    </package>
+  </packages>
+</coverage>
