@@ -1,0 +1,4 @@
+{
+  "LettuceEncrypt.UnitTests": "LettuceEncrypt",
+  "McMaster.AspNetCore.Kestrel.Certificates.UnitTests": "McMaster.AspNetCore.Kestrel.Certificates"
+}
